@@ -1,0 +1,6 @@
+venv/
+run/
+__pycache__/
+.DS_Store
+*.zip
+로컬_*.md
